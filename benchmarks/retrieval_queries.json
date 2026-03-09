@@ -1,0 +1,30 @@
+{
+  "Ichiro_Kishimi__Fumitake_Koga_The_Courage_to_be_Disliked__How_to_Change_Your_Life_and_Achieve_Real_Happiness_2017_Allen_Unwin_libgenli": [
+    {
+      "query": "What does the book say about trauma not existing?",
+      "expected_substrings": ["trauma does not exist", "trauma"]
+    },
+    {
+      "query": "How does the book explain anger?",
+      "expected_substrings": ["people fabricate anger", "anger"]
+    },
+    {
+      "query": "What are the life tasks discussed in the book?",
+      "expected_substrings": ["tasks that face you in life", "life tasks"]
+    }
+  ],
+  "Will_Storr_The_Status_Game__On_Social_Position_and_How_We_Use_It_2021_William_Collins_libgenli": [
+    {
+      "query": "What is the status game?",
+      "expected_substrings": ["status game", "social position"]
+    },
+    {
+      "query": "How do humans compete for status?",
+      "expected_substrings": ["compete for status", "status"]
+    },
+    {
+      "query": "What role does social position play?",
+      "expected_substrings": ["social position", "status"]
+    }
+  ]
+}
